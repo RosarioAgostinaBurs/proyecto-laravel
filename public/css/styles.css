@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Graduate&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Montserrat", serif;
+    background-color: #1a1a1f;
+}
+
+main {
+    background-color: #222227;
+}
+
+h1, h2 {
+    color: #f2f2f5;
+}
+
+p, label {
+    color: #c4c4c7;
+}
+
+.card {
+    background-color: #323236;
+}
+
+.dorado, hr, .btn-link  {
+    color: #bfa06a;
+}
+
+.portada {
+  background-image: url("../imagenes/portada.png");
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  width: 100%;
+  color: #fff;
+}
+
+.card-blog .card-body
+{
+    background-color: #39393d;
+}
+
+.card-user .card-body
+{
+    background-color: rgb(232, 232, 232);
+    border-radius: 5px 5px 0 0;
+}
+
+.card-header-blog
+{
+    min-height: 90px;
+}
+
+.card-blog p 
+{
+    font-size: 1.10rem;
+}
+
+.card-blog .card {
+    min-height: 330px;
+}
+
+button.btn.btn-primary 
+{
+    background-color: #bfa06a;
+    border: #bfa06a;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #151515;
+    color: #fff;
+    height: 80px;
+}
